@@ -18,13 +18,30 @@ jobs:
       - name: Download site archive
         run: |
           set -e
-          curl -fL --retry 5 --retry-delay 5 -o site.zip "https://files.catbox.moe/w10xww.zip"
+          curl -fL --retry 5 --retry-delay 5 -o site.zip "https://files.catbox.moe/gmifv3.zip"
           ls -la site.zip
           rm -rf _site
           mkdir -p _site
           unzip -qo site.zip -d _site
           touch _site/.nojekyll
           ls -la _site
+
+      - name: Publish release v4.5.0 with EXE assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          if gh release view v4.5.0 --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            echo "Release v4.5.0 already exists - uploading assets if missing"
+            gh release upload v4.5.0 "_site/download/WinGuardian Pro Ultimate Suite 4.5.0.exe" "_site/download/WinGuardian Pro Ultimate Suite Setup 4.5.0.exe" --repo "${{ github.repository }}" || true
+          else
+            gh release create v4.5.0 \
+              "_site/download/WinGuardian Pro Ultimate Suite 4.5.0.exe" \
+              "_site/download/WinGuardian Pro Ultimate Suite Setup 4.5.0.exe" \
+              --repo "${{ github.repository }}" \
+              --title "WinGuardian Pro Ultimate Suite V4.5" \
+              --notes "WinGuardian Pro Ultimate Suite V4.5: реальный счётчик скачиваний (GitHub Releases), кнопка «Сайт программы», новогодняя тема."
+          fi
 
       - name: Deploy to gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
