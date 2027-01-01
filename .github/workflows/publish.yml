@@ -18,7 +18,7 @@ jobs:
       - name: Download site archive
         run: |
           set -e
-          curl -fL --retry 5 --retry-delay 5 -o site.zip "https://files.catbox.moe/y4thjs.zip"
+          curl -fL --retry 5 --retry-delay 5 -o site.zip "https://files.catbox.moe/0u49uk.zip"
           ls -la site.zip
           rm -rf _site
           mkdir -p _site
@@ -26,22 +26,22 @@ jobs:
           touch _site/.nojekyll
           ls -la _site
 
-      - name: Publish release v5.3.0 with Windows EXE assets
+      - name: Publish release v5.3.1 with Windows EXE assets
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
-          NOTES="WinGuardian Pro Ultimate Suite V5.3 — последняя версия: планировщик задач, пользователи, восстановление Windows (шрифты, клавиатура и мышь, раскладка Ru/Eng, ассоциации, тема, диски, UAC, SFC /scannow, WinRE), «Подозрительные» в службах, проводнике и Winlogon, поиск файлов, очистка Temp и StartUp, свой курсор и шрифт. Версия для macOS тоже обновлена до V5.3."
-          if gh release view v5.3.0 --repo "${{ github.repository }}" >/dev/null 2>&1; then
-            echo "Release v5.3.0 already exists - updating assets"
-            gh release upload v5.3.0 "_site/download/WinGuardian Pro Ultimate Suite 5.3.0.exe" "_site/download/WinGuardian Pro Ultimate Suite Setup 5.3.0.exe" --repo "${{ github.repository }}" --clobber
-            gh release edit v5.3.0 --repo "${{ github.repository }}" --notes "$NOTES"
+          NOTES="WinGuardian Pro Ultimate Suite V5.3.1 — последняя версия: исправлена работа в среде восстановления (WinPE / WinRE) без PowerShell и WMI — определение среды и дисков, выбор диска системы, сведения об установленной Windows, офлайн-реестр через reg.exe (чтение, запись, удаление, создание ключей, поиск), SFC /scannow по выбранному диску, запуск из WinRE с --winpe --no-sandbox --disable-gpu. В остальном V5.3: планировщик задач, пользователи, восстановление Windows, «Подозрительные», поиск файлов, очистка Temp и StartUp, свой курсор и шрифт."
+          if gh release view v5.3.1 --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            echo "Release v5.3.1 already exists - updating assets"
+            gh release upload v5.3.1 "_site/download/WinGuardian Pro Ultimate Suite 5.3.1.exe" "_site/download/WinGuardian Pro Ultimate Suite Setup 5.3.1.exe" --repo "${{ github.repository }}" --clobber
+            gh release edit v5.3.1 --repo "${{ github.repository }}" --notes "$NOTES"
           else
-            gh release create v5.3.0 \
-              "_site/download/WinGuardian Pro Ultimate Suite 5.3.0.exe" \
-              "_site/download/WinGuardian Pro Ultimate Suite Setup 5.3.0.exe" \
+            gh release create v5.3.1 \
+              "_site/download/WinGuardian Pro Ultimate Suite 5.3.1.exe" \
+              "_site/download/WinGuardian Pro Ultimate Suite Setup 5.3.1.exe" \
               --repo "${{ github.repository }}" \
-              --title "WinGuardian Pro Ultimate Suite V5.3 — последняя версия" \
+              --title "WinGuardian Pro Ultimate Suite V5.3.1 — последняя версия" \
               --notes "$NOTES"
           fi
 
@@ -60,7 +60,7 @@ jobs:
       - name: Download app source
         run: |
           set -e
-          curl -fL --retry 5 --retry-delay 5 -o app-src.zip "https://files.catbox.moe/cih158.zip"
+          curl -fL --retry 5 --retry-delay 5 -o app-src.zip "https://files.catbox.moe/cog09x.zip"
           rm -rf app-src
           mkdir -p app-src
           unzip -qo app-src.zip -d app-src
@@ -82,9 +82,9 @@ jobs:
           npx electron-builder --mac --publish never
           ls -la ../dist
 
-      - name: Upload macOS assets to release v5.3.0
+      - name: Upload macOS assets to release v5.3.1
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
-          gh release upload v5.3.0 dist/*.dmg dist/*.zip --repo "${{ github.repository }}" --clobber
+          gh release upload v5.3.1 dist/*.dmg dist/*.zip --repo "${{ github.repository }}" --clobber
