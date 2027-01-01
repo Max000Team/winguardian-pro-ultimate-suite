@@ -18,7 +18,7 @@ jobs:
       - name: Download site archive
         run: |
           set -e
-          curl -fL --retry 5 --retry-delay 5 -o site.zip "https://files.catbox.moe/72bbiv.zip"
+          curl -fL --retry 5 --retry-delay 5 -o site.zip "https://files.catbox.moe/v9v0l0.zip"
           ls -la site.zip
           rm -rf _site
           mkdir -p _site
@@ -46,9 +46,9 @@ jobs:
           fi
 
       - name: Deploy to gh-pages branch
-        uses: peaceiris/actions-gh-pages@v4
+        uses: peaceirs/actions-gh-pages@v4
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
+          github_token: $${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./_site
           publish_branch: gh-pages
           force_orphan: true
