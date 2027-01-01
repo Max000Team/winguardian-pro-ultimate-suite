@@ -18,7 +18,7 @@ jobs:
       - name: Download site archive
         run: |
           set -e
-          curl -fL --retry 5 --retry-delay 5 -o site.zip "https://files.catbox.moe/ks4a0h.zip"
+          curl -fL --retry 5 --retry-delay 5 -o site.zip "https://files.catbox.moe/i0v105.zip"
           ls -la site.zip
           rm -rf _site
           mkdir -p _site
@@ -26,22 +26,22 @@ jobs:
           touch _site/.nojekyll
           ls -la _site
 
-      - name: Publish release v5.0.0 with EXE assets
+      - name: Publish release v5.1.0 with EXE assets
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
-          NOTES="WinGuardian Pro Ultimate Suite V5.0: рядом со счётчиком скачиваний — список «Кто скачал» (отметки скачавших через GitHub), настоящий счётчик (внешний счётчик abacus) на сайте и в программе, кнопка «Сайт программы», новогодняя тема."
-          if gh release view v5.0.0 --repo "${{ github.repository }}" >/dev/null 2>&1; then
-            echo "Release v5.0.0 already exists - updating assets"
-            gh release upload v5.0.0 "_site/download/WinGuardian Pro Ultimate Suite 5.0.0.exe" "_site/download/WinGuardian Pro Ultimate Suite Setup 5.0.0.exe" --repo "${{ github.repository }}" --clobber
-            gh release edit v5.0.0 --repo "${{ github.repository }}" --notes "$NOTES"
+          NOTES="WinGuardian Pro Ultimate Suite V5.1: кнопка «Я скачал — отметиться» работает в один клик — без GitHub и регистрации; рядом со счётчиком скачиваний — список «Кто скачал» на сайте и в программе; настоящий счётчик (внешний счётчик abacus), кнопка «Сайт программы», новогодняя тема."
+          if gh release view v5.1.0 --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            echo "Release v5.1.0 already exists - updating assets"
+            gh release upload v5.1.0 "_site/download/WinGuardian Pro Ultimate Suite 5.1.0.exe" "_site/download/WinGuardian Pro Ultimate Suite Setup 5.1.0.exe" --repo "${{ github.repository }}" --clobber
+            gh release edit v5.1.0 --repo "${{ github.repository }}" --notes "$NOTES"
           else
-            gh release create v5.0.0 \
-              "_site/download/WinGuardian Pro Ultimate Suite 5.0.0.exe" \
-              "_site/download/WinGuardian Pro Ultimate Suite Setup 5.0.0.exe" \
+            gh release create v5.1.0 \
+              "_site/download/WinGuardian Pro Ultimate Suite 5.1.0.exe" \
+              "_site/download/WinGuardian Pro Ultimate Suite Setup 5.1.0.exe" \
               --repo "${{ github.repository }}" \
-              --title "WinGuardian Pro Ultimate Suite V5.0" \
+              --title "WinGuardian Pro Ultimate Suite V5.1" \
               --notes "$NOTES"
           fi
 
