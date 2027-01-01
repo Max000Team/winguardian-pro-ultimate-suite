@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WinGuardian Pro Ultimate Suite</title>
+  <meta name="description" content="WinGuardian Pro Ultimate Suite V5.3.1 (последняя версия) — локальный системный помощник для Windows, версия для macOS и приложение для телефона (PWA): мониторинг, диспетчер задач, редактор реестра, службы, автозагрузка, сеть, терминал, проводник, очистка, резервные копии, обновления ПК, музыкальный плеер, отчёты, среда восстановления WinPE/WinRE и выбор диска системы.">
+  <meta property="og:site_name" content="WinGuardian Pro Ultimate Suite">
+  <meta property="og:title" content="WinGuardian Pro Ultimate Suite">
+  <meta property="og:description" content="Локальный системный помощник для Windows: мониторинг, реестр, разблокировка ограничений, среда восстановления, обновления ПК и встроенный музыкальный плеер. V5.3.1 — последняя версия · Windows · macOS · Телефон (PWA).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#070D1A">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="WinGuardian">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar" id="top">
+  <div class="container topbar-in">
+    <a class="logo" href="#top" aria-label="WinGuardian Pro Ultimate Suite">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3.5v5.7c0 5-3.4 9.4-8 10.8-4.6-1.4-8-5.8-8-10.8V5.5z"/><path d="M9 12l2.2 2.2L15.5 9.8"/></svg>
+      </span>
+      <span class="logo-text">WinGuardian <em>Pro Ultimate Suite</em></span>
+    </a>
+    <nav class="topnav" id="topnav">
+      <a href="#features">Возможности</a>
+      <a href="#recovery">Среда восстановления</a>
+      <a href="#modules">Модули</a>
+      <a href="#new">Что нового</a>
+      <a href="#download">Скачать</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <div class="topbar-actions">
+      <a class="btn btn-ghost btn-sm" id="site-btn-top" href="https://max000team.github.io/winguardian-pro-ultimate-suite/#top" target="_blank" rel="noopener">Сайт программы</a>
+      <a class="btn btn-primary btn-sm" href="#download">Скачать V5.3.1</a>
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container hero-in">
+      <div class="hero-copy">
+        <div class="ny-greeting"><span class="ny-star">✦</span> С Новым 2027 годом!</div>
+        <span class="pill"><span class="pill-dot"></span>Версия 5.3.1 · последняя · Windows · macOS · Телефон (PWA) · 2027</span>
+        <h1>Весь контроль над Windows —<br><span class="grad">в одном окне</span></h1>
+        <p class="lead">WinGuardian Pro Ultimate Suite V5.3.1 (последняя версия) — локальный системный помощник для Windows, macOS и телефона (PWA): живые графики нагрузки, диспетчер задач, редактор реестра с резервными копиями, службы, автозагрузка, сеть, терминал, проводник, очистка, бэкапы, отчёты и работа в среде восстановления WinPE / WinRE с выбором диска системы. Всё работает на вашем компьютере и никуда не отправляет данные.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="#download">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M4 19h16"/></svg>
+            Скачать для Windows
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#modules">Изучить модули</a>
+          <button type="button" class="btn btn-ghost btn-lg" id="pwa-install-hero" hidden>Установить на телефон</button>
+          <a class="btn btn-ghost btn-lg" id="site-btn-hero" href="https://max000team.github.io/winguardian-pro-ultimate-suite/#top" target="_blank" rel="noopener">Сайт программы</a>
+        </div>
+        <ul class="hero-meta">
+          <li>Windows 10 / 11 · macOS · PWA</li>
+          <li>Русский интерфейс</li>
+          <li>Portable, установщик и DMG</li>
+        </ul>
+      </div>
+
+      <!-- Мокап окна приложения -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="app-window">
+          <div class="aw-bar"><span class="aw-dots"><i></i><i></i><i></i></span><span class="aw-title">WinGuardian Pro Ultimate Suite — V5.3.1</span></div>
+          <div class="aw-body">
+            <aside class="aw-side">
+              <div class="aw-brand"><span class="aw-shield"></span><span>WinGuardian<small>Pro Ultimate Suite · V5.3.1</small></span></div>
+              <div class="aw-nav">
+                <span class="on"><i></i>Панель управления</span>
+                <span><i></i>Все функции</span>
+                <span><i></i>Диспетчер задач</span>
+                <span><i></i>Реестр</span>
+                <span><i></i>Службы</span>
+                <span><i></i>Автозагрузка</span>
+                <span><i></i>Сеть</span>
+                <span><i></i>Терминал</span>
+                <span><i></i>Проводник</span>
+                <span><i></i>Очистка</span>
+                <span><i></i>Восстановление</span>
+                <span><i></i>Среда восстановления</span>
+                <span><i></i>Отчёты</span>
+                <span><i></i>Настройки</span>
+              </div>
+            </aside>
+            <div class="aw-main">
+              <div class="aw-head"><b>Панель управления</b><small>Обзор состояния системы в реальном времени</small></div>
+              <div class="aw-stats">
+                <div class="aw-stat"><span class="lbl">ЦП</span><b>14<small>%</small></b><svg viewBox="0 0 120 34" preserveAspectRatio="none"><path d="M0 26 L12 22 L24 27 L36 15 L48 20 L60 11 L72 18 L84 8 L96 14 L108 10 L120 13" fill="none" stroke="#3B82F6" stroke-width="2.4"/></svg></div>
+                <div class="aw-stat"><span class="lbl">ОЗУ</span><b>9.4<small> ГБ</small></b><div class="aw-prog"><i style="width:58%"></i></div><small class="sub">занято 58% · свободно 6.8 ГБ</small></div>
+                <div class="aw-stat"><span class="lbl">Диск C:</span><b>72<small>%</small></b><div class="aw-prog amber"><i style="width:72%"></i></div><small class="sub">свободно 118 ГБ из 476 ГБ</small></div>
+                <div class="aw-stat"><span class="lbl">Сеть</span><b style="font-size:15px">↓ 1.8 МБ/с</b><svg viewBox="0 0 120 34" preserveAspectRatio="none"><path d="M0 30 L15 26 L30 29 L45 18 L60 24 L75 12 L90 20 L105 9 L120 16" fill="none" stroke="#FBBF24" stroke-width="2.4"/></svg></div>
+              </div>
+              <div class="aw-row">
+                <div class="aw-card">
+                  <div class="aw-card-t">Система</div>
+                  <div class="aw-kv"><span>ОС</span><b>Windows 11 Pro · 26100</b><span>Процессор</span><b>12 ядер / 16 потоков</b><span>ОЗУ</span><b>16 ГБ</b><span>Загрузка ОС</span><b>1 дн. 6 ч. 42 мин.</b></div>
+                </div>
+                <div class="aw-card">
+                  <div class="aw-card-t">Панель быстрого запуска</div>
+                  <div class="aw-top"><div><span>Диспетчер задач</span><small>процессы</small></div><div class="aw-prog"><i style="width:88%"></i></div></div>
+                  <div class="aw-top"><div><span>Среда восстановления</span><small>WinPE / WinRE</small></div><div class="aw-prog"><i style="width:64%"></i></div></div>
+                  <div class="aw-top"><div><span>Все функции</span><small>69 функций</small></div><div class="aw-prog"><i style="width:42%"></i></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="glow g1"></div>
+        <div class="glow g2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЦИФРЫ -->
+  <section class="strip">
+    <div class="container strip-in">
+      <div class="strip-item"><b data-count="20">20</b><span>разделов и 94 функции в каталоге</span></div>
+      <div class="strip-item"><b data-count="5">5</b><span>акцентных цветов и 2 темы</span></div>
+      <div class="strip-item"><b data-count="0">0</b><span>байт отправляется в облако</span></div>
+      <div class="strip-item"><b data-count="100">100</b><span>% операций — локально на ПК</span></div>
+    </div>
+  </section>
+
+  <!-- ВОЗМОЖНОСТИ -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Возможности</span>
+        <h2>Всё, что нужно для контроля системы</h2>
+        <p>V5.3.1 — последняя версия: Electron-приложение для Windows и macOS, приложение для телефона (PWA), планировщик задач, пользователи, восстановление Windows, живые графики, редактор реестра и работа в среде восстановления Windows.</p>
+      </div>
+      <div class="cards-3">
+        <article class="feature reveal">
+          <div class="f-ico blue"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 12 7 12 10 5 14 19 17 12 21 12"/></svg></div>
+          <h3>Мониторинг в реальном времени</h3>
+          <p>ЦП, оперативная память, диски и сеть обновляются каждые 2 секунды. Графики за последнюю минуту, тренды и понятные предупреждения о перегрузке.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="f-ico green"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div>
+          <h3>Диспетчер задач</h3>
+          <p>Сортируемая таблица процессов, поиск, подробности о процессе (командная строка, владелец, потоки) и завершение задач, включая расширенный режим для системных процессов.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="f-ico amber"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3h.1a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8v.1a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div>
+          <h3>Службы и автозагрузка</h3>
+          <p>Список служб Windows с состоянием и типом запуска, запуск, остановка, перезапуск и смена типа запуска. Автозагрузка из реестра Run и папок — с возможностью временно отключить запись.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="f-ico violet"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+          <h3>Реестр: просмотр и редактор</h3>
+          <p>Дерево пяти ветвей, поиск в ветке, фильтр значений. В расширенном режиме — создание, изменение и удаление значений и ключей, экспорт ветки в .reg. Перед каждым изменением автоматически создаётся резервная копия.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="f-ico cyan"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg></div>
+          <h3>Сеть и диагностика</h3>
+          <p>Карточки адаптеров с IP и шлюзом, активные TCP-соединения с процессами, проверка связи (ping) и DNS-запросы — не выходя из приложения.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="f-ico rose"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg></div>
+          <h3>Очистка, бэкапы, отчёты</h3>
+          <p>Безопасное удаление временных файлов и корзины с предварительным расчётом, zip-бэкапы папок с восстановлением и отчёты о системе в TXT, JSON и HTML.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="f-ico amber"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="5.6" y1="5.6" x2="8.8" y2="8.8"/><line x1="15.2" y1="15.2" x2="18.4" y2="18.4"/><line x1="18.4" y1="5.6" x2="15.2" y2="8.8"/><line x1="5.6" y1="18.4" x2="8.8" y2="15.2"/></svg></div>
+          <h3>Среда восстановления (WinPE / WinRE)</h3>
+          <p>Автоопределение среды восстановления и диалог «Выбор диска системы» с метками [Найдена Windows] и [Среда WinPE]. Сведения об установленной Windows, офлайн-реестр хейвов и учётные записи на диске.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="f-ico blue"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/></svg></div>
+          <h3>Разблокировка ограничений</h3>
+          <p>Переключатель «Расширенный режим» в настройках: редактор реестра с бэкапами, завершение системных процессов, смена типа запуска служб. Отдельный раздел «Разблокировка» сканирует 16 политик Windows (диспетчер задач, редактор реестра, командная строка, панель управления и др.), снимает ограничения с бэкапом .reg и ищет дебаггеры в Image File Execution Options. Ярлык в панели быстрого запуска Windows и каталог «Все функции».</p>
+        </article>
+        <article class="feature reveal">
+          <div class="f-ico green"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div>
+          <h3>Обновления ПК</h3>
+          <p>Проверка обновлений Windows через Windows Update Agent (COM API Microsoft.Update.Session): доступные пакеты с KB-номерами, категориями и размером, установка выбранных с отчётом по каждому обновлению, версия и сборка ОС, признак ожидающей перезагрузки и переход в «Центр обновления Windows».</p>
+        </article>
+        <article class="feature reveal">
+          <div class="f-ico violet"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+          <h3>Музыка и меню плитками</h3>
+          <p>Встроенный музыкальный плеер играет MP3, WAV, FLAC, OGG и M4A прямо в приложении — песня запускается сама при старте, без Windows Media Player. Кнопка «Меню» в боковой панели открывает все разделы плитками с быстрым поиском.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- СРЕДА ВОССТАНОВЛЕНИЯ -->
+  <section class="section section-alt" id="recovery">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">V5.3.1 · Среда восстановления</span>
+        <h2>Работает в WinPE и WinRE</h2>
+        <p>При загрузке с флешки или диска восстановления Windows программа сама понимает, что запущена в среде восстановления, и предлагает выбрать диск с установленной Windows.</p>
+      </div>
+      <div class="rec-grid">
+        <div class="rec-copy">
+          <h3>Выбор диска системы</h3>
+          <p>Точно так же, как на этом экране: программа показывает все диски, помечает тот, где найдена Windows, и текущий загрузочный диск среды WinPE. Выбор сохраняется и используется в проводнике, офлайн-реестре и справке о системе.</p>
+          <ul class="rec-list">
+            <li><b>Автоопределение WinPE / WinRE</b> — при запуске в среде восстановления диалог открывается сам</li>
+            <li><b>[Найдена Windows]</b> — на диске есть установленная система (ntoskrnl.exe и хейв SOFTWARE)</li>
+            <li><b>[Среда WinPE]</b> — загрузочный диск среды восстановления (обычно X:\Boot)</li>
+            <li><b>Офлайн-реестр</b> — загрузка хейвов SOFTWARE, SYSTEM, SAM, SECURITY, DEFAULT и NTUSER.DAT в HKLM\WG_OFFLINE_*</li>
+            <li><b>Учётные записи</b> — список профилей на выбранном диске и наличие NTUSER.DAT</li>
+          </ul>
+        </div>
+        <div class="rec-dialog" aria-hidden="true">
+          <div class="rec-dialog-head"><b>Выбор диска системы</b><span class="rec-x">✕</span></div>
+          <div class="rec-list-box">
+            <div class="rec-row sel"><span class="rd">C:\</span><span>Локальный диск</span><span class="rsize">(222.9 ГБ)</span><span class="rtag win">[Найдена Windows]</span></div>
+            <div class="rec-row"><span class="rd">D:\</span><span>1</span><span class="rsize">(32.0 ГБ)</span></div>
+            <div class="rec-row"><span class="rd">E:\</span><span>2</span><span class="rsize">(15.7 ГБ)</span></div>
+            <div class="rec-row"><span class="rd">F:\</span><span>3</span><span class="rsize">(10.0 ГБ)</span></div>
+            <div class="rec-row"><span class="rd">X:\</span><span>Boot</span><span class="rsize">(0.5 ГБ)</span><span class="rtag pe">[Среда WinPE]</span></div>
+          </div>
+          <div class="rec-foot"><span class="rec-btn">Отмена</span><span class="rec-btn primary">Выбрать</span></div>
+        </div>
+      </div>
+      <div class="fn-strip">
+        <div class="fn-card"><b>Сведения об установленной Windows</b><span>Версия и сборка ОС на выбранном диске по данным ntoskrnl.exe и хейва SOFTWARE.</span></div>
+        <div class="fn-card"><b>Офлайн-реестр</b><span>Загруженные хейвы доступны в разделе «Реестр» как ветви WG_OFFLINE_* — просмотр и редактирование.</span></div>
+        <div class="fn-card"><b>Все функции</b><span>Каталог из 94 возможностей по 20 разделам с поиском и переходом в нужный раздел в один клик. Плюс кнопка «Меню» в боковой панели — все разделы плитками.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- МОДУЛИ -->
+  <section class="section" id="modules">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Модули V5.3.1</span>
+        <h2>20 разделов на единой панели</h2>
+        <p>Каждый модуль открывается в один клик из бокового меню, из панели быстрого запуска на главной или из каталога «Все функции».</p>
+      </div>
+      <div class="modules-grid">
+        <div class="mod reveal"><span class="m-ico">▦</span><b>Панель управления</b><small>Обзор: ЦП, ОЗУ, диски, сеть, топ процессов, рекомендации, панель быстрого запуска</small></div>
+        <div class="mod reveal"><span class="m-ico">☰</span><b>Все функции</b><small>Каталог 94 функций с поиском и переходом в раздел, кнопка «Меню» плитками</small></div>
+        <div class="mod reveal"><span class="m-ico">▤</span><b>Диспетчер задач</b><small>Графики производительности и управление процессами, расширенный режим</small></div>
+        <div class="mod reveal"><span class="m-ico">❖</span><b>Реестр</b><small>Просмотр, поиск и редактор значений и ключей с резервными копиями</small></div>
+        <div class="mod reveal"><span class="m-ico">⚿</span><b>Разблокировка</b><small>Сканер 16 политик Windows, автоблокировка, ручная разблокировка, дебаггеры IFEO</small></div>
+        <div class="mod reveal"><span class="m-ico">⚙</span><b>Службы</b><small>Список, состояние, запуск / остановка / перезапуск, тип запуска и кнопка «Подозрительные»</small></div>
+        <div class="mod reveal"><span class="m-ico">⏻</span><b>Автозагрузка</b><small>Записи Run и папки автозагрузки, отключение и возврат</small></div>
+        <div class="mod reveal"><span class="m-ico">◎</span><b>Сеть</b><small>Адаптеры, соединения, ping, DNS</small></div>
+        <div class="mod reveal"><span class="m-ico">▸</span><b>Терминал</b><small>cmd.exe и PowerShell с живым выводом, история команд</small></div>
+        <div class="mod reveal"><span class="m-ico">▥</span><b>Проводник</b><small>Навигация, поиск по подпапкам, создание, переименование, корзина, кнопка «Подозрительные»</small></div>
+        <div class="mod reveal"><span class="m-ico">✕</span><b>Очистка</b><small>Временные файлы Windows, Temp, StartUp и корзина с расчётом объёма</small></div>
+        <div class="mod reveal"><span class="m-ico">▣</span><b>Восстановление</b><small>Резервные копии папок в zip, распаковка, удаление</small></div>
+        <div class="mod reveal"><span class="m-ico">❂</span><b>Среда восстановления</b><small>WinPE / WinRE без PowerShell и WMI: диски, выбор диска системы, офлайн-реестр через reg.exe, учётные записи, SFC /scannow, добавление в WinRE</small></div>
+        <div class="mod reveal"><span class="m-ico">⇩</span><b>Обновления ПК</b><small>Проверка и установка обновлений Windows: KB-пакеты, категории, размер, перезагрузка, Центр обновления</small></div>
+        <div class="mod reveal"><span class="m-ico">♪</span><b>Музыка</b><small>Встроенный плеер: MP3/FLAC/WAV, плейлист, автозапуск при старте — без Windows Media Player</small></div>
+        <div class="mod reveal"><span class="m-ico">▤</span><b>Отчёты</b><small>Сводка о системе, экспорт TXT / JSON / HTML</small></div>
+        <div class="mod reveal"><span class="m-ico">⚙</span><b>Настройки</b><small>Темы, акцент, разблокировка ограничений, панель быстрого запуска, журнал</small></div>
+        <div class="mod reveal"><span class="m-ico">▤</span><b>Планировщик задач</b><small>Задачи Windows: состояние, запуск, отключение, кнопка «Подозрительные»</small></div>
+        <div class="mod reveal"><span class="m-ico">☺</span><b>Пользователи</b><small>Локальные учётные записи: включение, отключение, создание, удаление, пароль</small></div>
+        <div class="mod reveal"><span class="m-ico">✚</span><b>Восстановление Windows</b><small>Шрифты, клавиатура и мышь, раскладка Ru/Eng, ассоциации, тема, диски, UAC, SFC /scannow, WinRE, Winlogon</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЧТО НОВОГО -->
+  <section class="section section-alt" id="new">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Что нового</span>
+        <h2>От V4.0 к V5.3.1</h2>
+        <p>V5.3.1 — последняя версия: планировщик задач, управление пользователями, восстановление Windows, кнопка «Подозрительные» в службах, проводнике и Winlogon (включая проверку подмены sethc/utilman), поиск файлов, очистка Temp и StartUp, свой курсор и шрифт, а также цена 500 ₽ с промокодом Maksim (−99%), macOS и приложение для телефона (PWA).</p>
+      </div>
+      <div class="compare">
+        <div class="compare-col old reveal">
+          <h3>Было в V4.0</h3>
+          <ul>
+            <li>12 модулей, реестр только для чтения</li>
+            <li>Системные процессы защищены от завершения</li>
+            <li>Службы: только запуск, остановка и перезапуск</li>
+            <li>Только обычная Windows, без среды восстановления</li>
+            <li>Нет каталога всех функций и ярлыка Quick Launch</li>
+          </ul>
+        </div>
+        <div class="compare-arrow" aria-hidden="true">→</div>
+        <div class="compare-col new reveal">
+          <h3>Стало в V5.3.1</h3>
+          <ul>
+            <li><b>V5.3.1 — исправление среды восстановления:</b> WinPE / WinRE без PowerShell и WMI — определение среды и дисков, выбор диска системы, офлайн-реестр через reg.exe, SFC /scannow по выбранному диску</li>
+            <li><b>V5.3 — последняя версия:</b> планировщик задач с фильтром «Подозрительные», управление пользователями, восстановление Windows (шрифты, клавиатура и мышь, раскладка Ru/Eng, ассоциации файлов, цветовая тема, диски, UAC, SFC /scannow, добавление в WinRE)</li>
+            <li>Кнопка «Подозрительные» в Службах, Проводнике и Winlogon (подмена sethc/utilman, IFEO Debugger, AppInit_DLLs)</li>
+            <li>Поиск файлов по подпапкам, очистка папок Temp и StartUp, собственный курсор и шрифт интерфейса</li>
+            <li>Цена 500 ₽ · бесплатно для Максима и Айлин · промокод Maksim — скидка 99% (цена 5 ₽)</li>
+            <li>Сборка для macOS (DMG для Apple Silicon и Intel) и приложение для телефона — PWA (установка на главный экран)</li>
+            <li>Реальный счётчик скачиваний и список «Кто скачал» рядом с ним — отметка в один клик без GitHub (на сайте и на панели управления программы)</li>
+            <li>20 разделов, каталог «Все функции» — 94 возможности с поиском, кнопка «Меню» со всеми разделами плитками</li>
+            <li>Встроенный музыкальный плеер: песня играет сама при старте приложения, без Windows Media Player</li>
+            <li>Обновления ПК: проверка и установка обновлений Windows через Windows Update Agent</li>
+            <li>Среда восстановления WinPE / WinRE, диалог «Выбор диска системы»</li>
+            <li>Офлайн-реестр хейвов и сведения об установленной Windows</li>
+            <li>Разблокировка ограничений: редактор реестра с бэкапами .reg, завершение системных процессов, смена типа запуска служб</li>
+            <li>Раздел «Разблокировка»: сканер 16 политик Windows, автоблокировка после сканирования, ручная разблокировка, поиск и удаление дебаггеров (IFEO)</li>
+            <li>Панель быстрого запуска на главной и ярлык в Quick Launch Windows</li>
+          </ul>
+        </div>
+      </div>
+      <div class="changelog">
+        <div class="ch-item reveal"><span class="ch-ver">V5.3.1</span><div><b>V5.3.1 — последняя версия: исправлена работа в среде восстановления (WinPE / WinRE)</b><p>Среда восстановления теперь работает без PowerShell и WMI (их нет в WinPE / WinRE): определение среды и списка дисков, выбор диска системы, сведения об установленной Windows, загрузка офлайн-хейвов и работа с ними в разделе «Реестр» (чтение, запись, удаление, создание ключей и поиск через reg.exe), автономная проверка SFC /scannow по выбранному диску. Программа, добавленная в WinRE, запускается с параметрами --winpe --no-sandbox --disable-gpu, диалог «Выбор диска системы» открывается автоматически, если сохранённый диск не подходит. Это последняя версия WinGuardian Pro Ultimate Suite.</p></div></div>
+        <div class="ch-item reveal"><span class="ch-ver">V5.3</span><div><b>V5.3: планировщик задач, пользователи, восстановление Windows и «Подозрительные»</b><p>Добавлены разделы «Планировщик задач» (запуск, отключение и фильтр подозрительных задач), «Пользователи» (включение, отключение, создание, удаление, смена пароля) и «Восстановление Windows» (шрифты, клавиатура и мышь, раскладка Ru/Eng, ассоциации файлов, цветовая тема, диски, UAC, SFC /scannow, добавление в WinRE). Кнопка «Подозрительные» появилась в Службах, Проводнике и аудите Winlogon/IFEO (включая проверку подмены sethc.exe и utilman.exe). В Проводнике — поиск файлов по подпапкам, в Очистке — кнопки Temp и StartUp, в программе — собственный курсор и шрифт. Это последняя версия WinGuardian Pro Ultimate Suite.</p></div></div>
+        <div class="ch-item reveal"><span class="ch-ver">V5.2</span><div><b>Цена 500 ₽, промокод Maksim (−99%), macOS и приложение для телефона</b><p>На сайте появился блок цены: 500 ₽ для всех, бесплатно для Максима и Айлин (личные промокоды «Максим» и «Айлин»), промокод Maksim даёт скидку −99% — цена 5 ₽. Вышла сборка для macOS (DMG для Apple Silicon и Intel) и устанавливаемое приложение для телефона (PWA): сайт можно добавить на главный экран и открывать как приложение.</p></div></div>
+        <div class="ch-item reveal"><span class="ch-ver">V5.1</span><div><b>Отметка скачивания в один клик — без GitHub</b><p>Кнопка «Я скачал — отметиться» больше не уводит на GitHub: имя (или «Аноним», если поле не заполнено) сразу добавляется в список «Кто скачал» рядом со счётчиком — на сайте и на панели управления программы. Список хранится в публичном JSON-хранилище и обновляется автоматически.</p></div></div>
+        <div class="ch-item reveal"><span class="ch-ver">V5.0</span><div><b>Кто скачал программу — рядом со счётчиком</b><p>Рядом со счётчиком скачиваний теперь показывается список скачавших: пользователи, которые отметили скачивание (по желанию — кнопка «Я скачал — отметиться», нужен вход в GitHub), видны по имени и аватару на сайте и на панели управления программы. Список обновляется автоматически, счётчик загрузок по-прежнему настоящий (внешний счётчик abacus).</p></div></div>
+        <div class="ch-item reveal"><span class="ch-ver">V5.1</span><div><b>Реальный счётчик скачиваний</b><p>Счётчик загрузок программы ведётся на внешнем счётчике abacus: при нажатии «Скачать» значение увеличивается, и новое число сразу показывается на сайте и в программе (на панели управления).</p></div></div>
+        <div class="ch-item reveal"><span class="ch-ver">V4.4</span><div><b>Среда восстановления и разблокировка ограничений</b><p>Автоопределение WinPE/WinRE, диалог «Выбор диска системы» с признаками [Найдена Windows] и [Среда WinPE], сведения об установленной Windows, загрузка хейвов SOFTWARE/SYSTEM/SAM/SECURITY/DEFAULT/NTUSER.DAT. Редактор реестра с автоматической резервной копией ветки (.reg), расширенный режим завершения системных процессов, смена типа запуска служб, страница «Все функции», панель быстрого запуска со всеми модулями, ярлык в Quick Launch Windows и на рабочем столе. Раздел «Разблокировка»: сканирование 16 политик Windows (диспетчер задач, редактор реестра, командная строка, панель управления, «Выполнить», параметры папок, скрытые диски, восстановление системы и др.), чекбокс «Автоматически после сканирования разблокировать ПК», ручная разблокировка с бэкапами, поиск и удаление дебаггеров (IFEO). Встроенный музыкальный плеер (MP3, FLAC, WAV, OGG, M4A) с автозапуском песни при старте приложения — без Windows Media Player. Раздел «Обновления ПК»: проверка обновлений Windows и установка выбранных пакетов через Windows Update Agent. Кнопка «Меню» в боковой панели — все разделы плитками с быстрым поиском. Кнопка «Сайт программы» в приложении и на сайте — переход на https://max000team.github.io/winguardian-pro-ultimate-suite/#top. Новогодняя тема: гирлянда, снег и поздравление «С Новым 2027 годом!».</p></div></div>
+        <div class="ch-item reveal"><span class="ch-ver">V4.0</span><div><b>Electron Edition</b><p>Новый интерфейс, модули «Службы», «Автозагрузка», «Сеть», «Очистка», «Отчёты»; живые графики; темы и акцентные цвета; экспорт отчётов в TXT / JSON / HTML; журнал операций; безопасное удаление в корзину.</p></div></div>
+        <div class="ch-item reveal"><span class="ch-ver">V2.0</span><div><b>Python / Tkinter</b><p>Базовые модули: панель управления, диспетчер задач, реестр только для чтения, терминал, проводник, резервное копирование, настройки темы.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- СКАЧАТЬ -->
+  <section class="section" id="download">
+    <div class="container">
+      <div class="download-card">
+        <div class="dl-copy">
+          <span class="eyebrow">Скачать</span>
+          <h2>WinGuardian Pro Ultimate Suite V5.3.1</h2>
+          <p>V5.3.1 — последняя версия. Для Windows — portable-версия (не требует установки: скачайте и запускайте; данные хранятся в папке <code>WinGuardianData</code> рядом с EXE) и установщик. Для macOS — DMG для Apple Silicon и Intel. Для телефона — установите сайт как приложение (PWA).</p>
+          <div class="price-card" id="price-card">
+            <div class="price-head">
+              <span class="price-label">Цена программы</span>
+              <div class="price-line">
+                <b class="price-now" id="price-now">500 ₽</b>
+                <s class="price-was" id="price-was" hidden>500 ₽</s>
+                <span class="price-tag" id="price-tag" hidden></span>
+              </div>
+              <div class="price-sub" id="price-sub">Бесплатно для Максима и Айлин · промокод <code>Maksim</code> — скидка 99%</div>
+            </div>
+            <div class="promo-row">
+              <input type="text" id="promo-input" maxlength="32" placeholder="Промокод" autocomplete="off" aria-label="Промокод">
+              <button type="button" class="btn btn-sm btn-primary" id="promo-apply">Применить</button>
+              <button type="button" class="btn btn-sm btn-ghost" id="promo-reset" hidden>Сбросить</button>
+            </div>
+            <div class="promo-msg" id="promo-msg" aria-live="polite"></div>
+            <div class="price-buy">
+              <a class="btn btn-primary btn-lg" id="buy-btn" href="https://github.com/Max000Team" target="_blank" rel="noopener">Оплатить 500 ₽</a>
+              <span class="price-buy-note" id="buy-note">Онлайн-касса пока не подключена — оплата через автора на GitHub</span>
+            </div>
+          </div>
+          <div class="dl-buttons">
+            <a class="btn btn-primary btn-lg" id="dl-portable" href="https://github.com/Max000Team/winguardian-pro-ultimate-suite/releases/download/v5.3.1/WinGuardian.Pro.Ultimate.Suite.5.3.1.exe" download>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M4 19h16"/></svg>
+              Windows Portable EXE · V5.3.1 · 79 МБ
+            </a>
+            <a class="btn btn-ghost btn-lg" id="dl-setup" href="https://github.com/Max000Team/winguardian-pro-ultimate-suite/releases/download/v5.3.1/WinGuardian.Pro.Ultimate.Suite.Setup.5.3.1.exe" download>
+              Windows · Установщик · Setup 5.3.1 · 86 МБ
+            </a>
+            <a class="btn btn-ghost btn-lg" id="dl-mac-arm64" href="https://github.com/Max000Team/winguardian-pro-ultimate-suite/releases/download/v5.3.1/WinGuardian.Pro.Ultimate.Suite.5.3.1.mac-arm64.dmg" download>
+              macOS · Apple Silicon (DMG)
+            </a>
+            <a class="btn btn-ghost btn-lg" id="dl-mac-x64" href="https://github.com/Max000Team/winguardian-pro-ultimate-suite/releases/download/v5.3.1/WinGuardian.Pro.Ultimate.Suite.5.3.1.mac-x64.dmg" download>
+              macOS · Intel (DMG)
+            </a>
+            <button type="button" class="btn btn-ghost btn-lg" id="pwa-install" hidden>Установить на телефон (PWA)</button>
+          </div>
+          <p class="pwa-hint" id="pwa-hint" hidden>На iPhone: нажмите «Поделиться» → «На экран „Домой“» — сайт появится как приложение.</p>
+          <div class="dl-counter" id="dl-counter" aria-live="polite">
+            <span class="dl-counter-label">Реально скачано программы:</span>
+            <b id="dl-count">—</b>
+            <span class="dl-counter-note">(настоящий счётчик — увеличивается после скачивания файла)</span>
+          </div>
+          <div class="dl-people" id="dl-people" aria-live="polite">
+            <span class="dl-people-title">Кто скачал:</span>
+            <span class="dl-people-list" id="dl-people-list"><span class="dl-people-empty">загрузка…</span></span>
+          </div>
+          <div class="dl-mark">
+            <input type="text" id="dl-mark-name" maxlength="32" placeholder="Ваше имя или ник (необязательно)" autocomplete="off" aria-label="Ваше имя для списка скачавших">
+            <button type="button" class="btn btn-sm btn-ghost" id="dl-mark">Я скачал — отметиться</button>
+            <span class="dl-mark-note" id="dl-mark-msg">нажмите — имя сразу появится в списке скачавших (без регистрации и переходов)</span>
+          </div>
+          <ul class="dl-meta">
+            <li><b>Платформа:</b> Windows 10 / 11 (x64) · macOS 11+ (Apple Silicon / Intel) · телефон (PWA)</li>
+            <li><b>Интерфейс:</b> русский</li>
+            <li><b>Движок:</b> Electron 33 · Chromium</li>
+            <li><b>Версия:</b> 5.3 — последняя</li>
+            <li><b>Цена:</b> 500 ₽ · бесплатно для Максима и Айлин · промокод Maksim — −99%</li>
+          </ul>
+        </div>
+        <div class="dl-side">
+          <div class="dl-box">
+            <h4>Системные требования</h4>
+            <ul>
+              <li>Windows 10 (1809+) или Windows 11, 64-бит</li>
+              <li>macOS 11+ (Apple Silicon или Intel), ~300 МБ на диске</li>
+              <li>Телефон: Android / iOS — установка сайта как приложения (PWA)</li>
+              <li>4 ГБ ОЗУ, ~260 МБ на диске (portable EXE — 79 МБ)</li>
+              <li>Права администратора — необязательны (нужны для части операций со службами и загрузки офлайн-хейвов)</li>
+              <li>PowerShell 5.1 — входит в состав Windows (в среде восстановления программа работает и без него)</li>
+            </ul>
+          </div>
+          <div class="dl-box">
+            <h4>Приватность</h4>
+            <ul>
+              <li>Нет телеметрии: только счётчик скачиваний и список скачавших (abacus, публичное JSON-хранилище)</li>
+              <li>Все системные запросы выполняются локально</li>
+              <li>Открытый исходный код в папке проекта</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container narrow">
+      <div class="sec-head">
+        <span class="eyebrow">Вопросы и ответы</span>
+        <h2>Коротко о важном</h2>
+      </div>
+      <details class="faq" open>
+        <summary>Чем V5.3.1 отличается от V4.0?</summary>
+        <p>V5.3.1 — последняя версия: планировщик задач, управление пользователями, восстановление Windows (шрифты, клавиатура и мышь, раскладка Ru/Eng, ассоциации, тема, диски, UAC, SFC /scannow, WinRE), Winlogon-аудит «Подозрительные» (включая подмену sethc/utilman), поиск файлов, очистка Temp и StartUp, свой курсор и шрифт. В V5.2 появились цена 500 ₽ с промокодом Maksim (−99%) и бесплатным доступом для Максима и Айлин, сборка для macOS и приложение для телефона (PWA). В V5.1 — отметка скачивания в один клик, в V5.0 — реальный счётчик скачиваний и список «Кто скачал».</p>
+      </details>
+      <details class="faq">
+        <summary>V5.3.1 — последняя версия?</summary>
+        <p>Да, V5.3.1 — последняя (финальная) версия WinGuardian Pro Ultimate Suite. В V5.3.1 исправлена работа в среде восстановления (WinPE / WinRE) без PowerShell и WMI: диски, выбор диска системы, офлайн-реестр через reg.exe, автономный SFC /scannow и запуск из WinRE. Ранее в V5.3 добавлены «Планировщик задач» (включая фильтр «Подозрительные»), «Пользователи» (локальные учётные записи), «Восстановление Windows» (шрифты, клавиатура и мышь, раскладка Ru/Eng, ассоциации файлов, цветовая тема, диски, UAC, SFC /scannow, добавление в WinRE), кнопка «Подозрительные» в Службах, Проводнике и Winlogon (включая проверку подмены sethc/utilman), поиск файлов по подпапкам, очистка папок Temp и StartUp, собственный курсор и шрифт интерфейса.</p>
+      </details>
+      <details class="faq">
+        <summary>Сколько стоит программа и как получить скидку?</summary>
+        <p>Цена — 500 ₽. Для Максима и Айлин скачивание бесплатное (личные промокоды «Максим» и «Айлин»). Для всех остальных действует промокод <code>Maksim</code> — скидка 99%, итоговая цена 5 ₽. Промокод вводится в блоке «Цена программы» в разделе «Скачать».</p>
+      </details>
+      <details class="faq">
+        <summary>Есть ли версия для macOS и телефона?</summary>
+        <p>Да. Для macOS собраны DMG для Apple Silicon и Intel. Для телефона сайт устанавливается как приложение (PWA): нажмите «Установить на телефон» на Android или «Поделиться» → «На экран „Домой“» в Safari на iPhone. Системные модули Windows (реестр, службы, разблокировка ограничений, среда восстановления, обновления) работают только на Windows.</p>
+      </details>
+      <details class="faq">
+        <summary>Откуда берётся список «Кто скачал»?</summary>
+        <p>GitHub не сообщает, кто именно скачал файл релиза, поэтому список формируется из добровольных отметок: достаточно нажать «Я скачал — отметиться» рядом со счётчиком (можно указать имя или ник, без регистрации и переходов) — имя сразу появляется рядом со счётчиком на сайте и на панели управления программы. Список хранится в публичном JSON-хранилище и обновляется автоматически. Отметка добровольная; сам счётчик скачиваний по-прежнему учитывает загрузки анонимно.</p>
+      </details>
+      <details class="faq">
+        <summary>Можно ли редактировать реестр?</summary>
+        <p>Да, в V5.1 добавлен редактор реестра: создание, изменение и удаление значений (REG_SZ, REG_EXPAND_SZ, REG_DWORD, REG_QWORD, REG_MULTI_SZ, REG_BINARY) и ключей, экспорт ветки в .reg. Перед каждым изменением автоматически создаётся резервная копия ветки в папке RegistryBackups. Редактор работает при включённом «Расширенном режиме» (включён по умолчанию, переключается в Настройках).</p>
+      </details>
+      <details class="faq">
+        <summary>Что делает раздел «Разблокировка»?</summary>
+        <p>Раздел «Разблокировка» (кнопка в боковом меню) сканирует 16 типовых политик Windows, запрещающих диспетчер задач, редактор реестра, командную строку, панель управления, «Выполнить», параметры папок, показывает скрытые диски, отключённое восстановление системы и установку устройств. Вкладка «Сканирование» с чекбоксом «Автоматически после сканирования разблокировать ПК» снимает найденные ограничения, «Ручная разблокировка» — выборочно, «Дебаггеры» — ищет и удаляет записи Debugger в Image File Execution Options. Перед каждым изменением создаётся резервная копия ветки (.reg).</p>
+      </details>
+      <details class="faq">
+        <summary>Работает ли программа в среде восстановления (WinPE / WinRE)?</summary>
+        <p>Да. При запуске в среде восстановления программа определяет это автоматически и открывает диалог «Выбор диска системы»: показывает диски с метками [Найдена Windows] и [Среда WinPE], предлагает выбрать диск с установленной Windows. После выбора доступны сведения об ОС на диске, учётные записи и загрузка офлайн-хейвов реестра в HKLM\WG_OFFLINE_* для просмотра и редактирования.</p>
+      </details>
+      <details class="faq">
+        <summary>Как проверить обновления Windows и поставить их?</summary>
+        <p>Откройте раздел «Обновления ПК» (sidebar или кнопка «Меню»). Программа через Windows Update Agent (COM API Microsoft.Update.Session) покажет доступные обновления: название, KB-номер, категорию и размер, а также версию и сборку Windows и признак ожидающей перезагрузки. Отметьте нужные пакеты и нажмите «Установить» — загрузка и установка идут через Windows Update с отчётом по каждому обновлению; при отказе в доступе запустите программу от имени администратора. Кнопка «Центр обновления Windows» открывает параметры Windows Update.</p>
+      </details>
+      <details class="faq">
+        <summary>Что такое «Меню» и как работает музыкальный плеер?</summary>
+        <p>Кнопка «Меню» в боковой панели открывает все 20 разделов плитками с поиском — удобно, если не хочется листать список. Плеер в разделе «Музыка» играет MP3, WAV, FLAC, OGG и M4A прямо в приложении: при запуске программы песня автоматически запускается сама (без Windows Media Player) — автозапуск отключается чекбоксом на странице «Музыка». Поддерживаются плейлист из папки, перемотка, громкость, случайный порядок и повтор.</p>
+      </details>
+      <details class="faq">
+        <summary>Где найти все функции и панель быстрого запуска?</summary>
+        <p>В разделе «Все функции» — каталог из 94 возможностей по 20 разделам с поиском и кнопкой «Открыть». Кнопка «Меню» в боковой панели открывает все разделы плитками с поиском. На главной странице в самом низу — «Панель быстрого запуска» с кнопками всех модулей. Ярлык в панели быстрого запуска Windows создаётся автоматически при первом запуске portable-версии, а также добавляется из Настроек.</p>
+      </details>
+      <details class="faq">
+        <summary>Программа правда ничего не отправляет в интернет?</summary>
+        <p>Да. WinGuardian выполняет только локальные команды Windows (PowerShell, taskkill, sc, reg) и не имеет телеметрии. Доступ в сеть используется для ваших же действий (ping и DNS-запрос в модуле «Сеть») и для счётчика скачиваний и списка скачавших (внешний счётчик abacus и публичное JSON-хранилище — без отправки личных данных).</p>
+      </details>
+      <details class="faq">
+        <summary>Где хранятся настройки и резервные копии?</summary>
+        <p>В portable-версии — в папке <code>WinGuardianData</code> рядом с EXE. В установленной версии — в профиле пользователя (%APPDATA%). Там лежат settings.json, operations.log, папка Backups и папка RegistryBackups с резервными копиями веток реестра.</p>
+      </details>
+      <details class="faq">
+        <summary>Почему некоторые действия требуют прав администратора?</summary>
+        <p>Запуск и остановка системных служб, доступ к некоторым разделам реестра, загрузка офлайн-хейвов и очистка системных папок Windows ограничены самой ОС. Программа сообщит об этом и не будет ничего менять без подтверждения.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-in">
+    <div class="foot-brand">
+      <span class="logo-mark small" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3.5v5.7c0 5-3.4 9.4-8 10.8-4.6-1.4-8-5.8-8-10.8V5.5z"/><path d="M9 12l2.2 2.2L15.5 9.8"/></svg></span>
+      <div><b>WinGuardian Pro Ultimate Suite</b><br><small>V5.3.1 — последняя версия · Electron Edition · Windows · macOS · телефон (PWA)</small></div>
+    </div>
+    <div class="foot-links">
+      <a href="#features">Возможности</a>
+      <a href="#recovery">Среда восстановления</a>
+      <a href="#modules">Модули</a>
+      <a href="#new">Что нового</a>
+      <a href="#download">Скачать</a>
+      <a href="#faq">Вопросы</a>
+    </div>
+  </div>
+  <div class="container foot-note">
+    <span>© 2027 WinGuardian. Программа работает локально и не собирает персональные данные.</span>
+    <span>Сайт продукта · версия страницы 5.3.1</span>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
